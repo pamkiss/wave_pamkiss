@@ -1,6 +1,3 @@
-import 'package:meta/meta.dart';
-import 'package:wave_pamkiss/models/models.dart';
-
 class Post {
   final String userName;
   final String avatarUrl;

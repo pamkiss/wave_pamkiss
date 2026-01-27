@@ -1,10 +1,10 @@
 // import 'package:meta/meta.dart';
 
-class User {
+class UserModel {
   final String name;
   final String imageUrl;
 
-  User({
+  UserModel({
     required this.name, 
     required this.imageUrl,
     });

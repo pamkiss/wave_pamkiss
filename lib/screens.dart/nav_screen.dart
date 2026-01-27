@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import 'package:wave_pamkiss/screens.dart/home_screen.dart';
+import 'package:wave_pamkiss/screens.dart/menu_page.dart';
+import 'package:wave_pamkiss/screens.dart/notification_page.dart';
 import 'package:wave_pamkiss/widget/widget.dart';
 
 class NavScreen extends StatefulWidget {
@@ -13,11 +15,10 @@ class NavScreen extends StatefulWidget {
 class _NavScreenState extends State<NavScreen> {
   final List<Widget> _screens = [
     HomeScreen(),
-    Scaffold(),
-    Scaffold(),
-    Scaffold(),
-    Scaffold(),
-    Scaffold(),
+    VideoPage(),
+    NotificationPage(),
+    MenuPage(),
+    
   ];
   final List <IconData> _icons = [
     Icons.home,

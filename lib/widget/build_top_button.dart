@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:wave_pamkiss/screens.dart/library_page.dart';
 
 class BuildTopButton extends StatelessWidget {
   const BuildTopButton({super.key});
@@ -20,7 +21,9 @@ class BuildTopButton extends StatelessWidget {
             _buildSingleButton(
               icon: Icons.library_books,
               label: "Library",
-              onTap: () {},
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (_) => LibraryPage()));
+              },
             )
                 ],),
     );

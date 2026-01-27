@@ -196,5 +196,88 @@ final List<AppItems> yourSchoolApps =[
     AppItems(imagePath: "assets/Rectangle 67(2).png", name: "ColorSwipe"),
   ];
 
+   
+   final List <NotificationItems> todayNotifications = [
+    NotificationItems(
+      userName: "Adeleke Pamilerin",
+      action: "like your post",
+      time: "4 minute ago",
+      profileImage: "assets/Ellipse 3 (1).png",
+      postImage: "assets/Rectangle 114.png",
+    ),
+    NotificationItems(
+      userName: "Oteyowo Olakanmi", 
+      action: "like your post",
+       time: "4 minute ago",
+        profileImage: "assets/Ellipse 3 (2).png",
+        postImage: "assets/Rectangle 115.png"
+        ),
+        NotificationItems(userName: "Akorede waheed",
+         action: "like your post",
+          time: "4 minute ago", 
+          profileImage: "assets/Ellipse 3 (3).png",
+          postImage:"assets/Rectangle 116.png",
+     ),
+   ];
+
+   final List <NotificationItems> weekNotifications =[
+    NotificationItems(
+      userName: "Adekunle Timilehin", 
+      action: "commented on your post",
+      time: "2 days ago",
+      profileImage: "assets/Ellipse 3 (1).png",
+      postImage: "assets/Rectangle 122.png",
+    ),
+    NotificationItems(
+      userName: "john shild", 
+      action: "commented on your post",
+       time: "2 days ago",
+        profileImage: "assets/Ellipse 3 (1).png",
+        postImage: "assets/Rectangle 123.png",
+        ),
+      NotificationItems(
+        userName: "Smith glory",
+         action: "commented on your post",
+          time: "2 days ago", 
+          profileImage: "assets/Ellipse 3 (1).png",
+          postImage: "assets/Rectangle 122.png"
+        ),
+        NotificationItems(
+          userName: "lekan aderibigbe",
+           action: "commented on your post", 
+           time: "2 days ago",
+            profileImage: "assets/Ellipse 3 (1).png",
+            postImage: "assets/Rectangle 125 (1).png"
+            ),
+        NotificationItems(
+          userName: "Bejide Busayo",
+           action: "commented on your post",
+            time: "2 days ago",
+             profileImage: "assets/Ellipse 3 (1).png",
+             postImage: "assets/Rectangle 126.png"
+         ),
+   ];
+
+    final List<NotificationItems> allUsers =[
+      ...todayNotifications,
+      ...weekNotifications,
+    ];
+
+
+    final UserModel currentUser = UserModel(
+      name: "Adeleke Pamilerin",
+       imageUrl: "assets/Rectangle 23(6).png");
+
+  // final List<Map<String, String>> peopleList =[
+  //   {"name": "Adeleke Pamilerin", "role": "Student"},
+  //   {"name": "Lookman Johnson", "role": "Student"},
+  //   {"name": "Bejide Busayo", "role": "Lecturer"},
+  //   {"name": "Adebisi Timilehin", "role": "Student"},
+  //   {"name": "Lekan Aderibigbe", "role": "Student"},
+  //   {"name": "Bimpe wumi", "role": "Student"},
+  //   {"name": "Florence warnaold", "role": "Student"},
+  // ];
+
+
 
 
